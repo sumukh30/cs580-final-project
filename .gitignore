@@ -1,0 +1,38 @@
+# Instructor materials, local data and historical report
+/Project_CS580-5.pdf
+/CS580_report_draft.md
+/data/
+CS580*student*datasets*.zip
+CS580_4line_student_datasets/
+
+# Keep dataset-derived tuple dumps local unless release is permitted
+/cs580_project/results/problem*.txt
+
+# Local environments, caches and scratch runs
+.venv/
+.venv313/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+reruns/
+*.log
+test-results.txt
+*.tmp
+*.swp
+*~
+
+# Local configuration and credentials
+.env
+.env.*
+.my.cnf
+.mylogin.cnf
+credentials
+credentials.*
+secrets/
+*.pem
+*.key
+
+# Internal academic documents
+/cs580_project/FINAL_AUDIT.md
+/cs580_project/REPORT.md

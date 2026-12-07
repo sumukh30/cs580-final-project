@@ -1,0 +1,10 @@
+-> Inner hash join (R4.A4 = R3.A4)  (cost=626e+9 rows=625e+9) (actual time=366..462 rows=500 loops=1)
+    -> Table scan on R4  (cost=45.8e-6 rows=5000) (actual time=0.00896..0.506 rows=5000 loops=1)
+    -> Hash
+        -> Inner hash join (R3.A3 = R2.A3)  (cost=1.25e+9 rows=1.25e+9) (actual time=138..262 rows=2.03e+6 loops=1)
+            -> Table scan on R3  (cost=50.6e-6 rows=5000) (actual time=0.00533..0.506 rows=5000 loops=1)
+            -> Hash
+                -> Inner hash join (R2.A2 = R1.A2)  (cost=2.5e+6 rows=2.5e+6) (actual time=0.882..47.3 rows=2.03e+6 loops=1)
+                    -> Table scan on R2  (cost=0.011 rows=5000) (actual time=0.00183..0.696 rows=5000 loops=1)
+                    -> Hash
+                        -> Table scan on R1  (cost=500 rows=5000) (actual time=0.00988..0.62 rows=5000 loops=1)

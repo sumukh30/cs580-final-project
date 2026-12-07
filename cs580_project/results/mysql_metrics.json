@@ -1,0 +1,15 @@
+{
+  "version": "8.4.13",
+  "rows": 500,
+  "equal_outputs": true,
+  "median_client_ms": 360.7690420176368,
+  "samples_ms": [
+    391.19041702360846,
+    380.9441249759402,
+    353.072208003141,
+    356.5870000165887,
+    360.7690420176368
+  ],
+  "timing": "execute plus fetch; excludes setup and verification",
+  "indexes": "none; input deduplicated before insert"
+}

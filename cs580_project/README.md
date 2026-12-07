@@ -23,8 +23,8 @@ The project also includes a MySQL implementation of the selective four-relation 
 
 | Component | Specification |
 |---|---|
-| Processor | Apple Silicon |
-| Memory | 16 GiB |
+| Processor | Apple M4 Pro |
+| Memory | 24 GiB |
 | Python | 3.13.7 |
 | MySQL Server | 8.4.13 |
 | MySQL Connector/Python | 26.10.0 |
